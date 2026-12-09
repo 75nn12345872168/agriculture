@@ -2,56 +2,56 @@
   "localities": [
     {
       "ADM2_NAME": "Al Rahd",
-      "GSCSI": 50.41,
+      "GSCSI": 51.15,
       "GSCSI_Class_Label": "متوسط",
       "NDMI": -0.08,
       "NDVI": 0.23,
-      "Rain_Season_mm": 374.2,
-      "Rainfall_Anomaly_Pct": -30.33,
+      "Rain_Season_mm": 405.02,
+      "Rainfall_Anomaly_Pct": -24.56,
       "TCI": 99.03,
       "VCI": 47.44
     },
     {
       "ADM2_NAME": "Al Faw",
-      "GSCSI": 49.18,
+      "GSCSI": 49.47,
       "GSCSI_Class_Label": "خطر",
       "NDMI": -0.13,
       "NDVI": 0.15,
-      "Rain_Season_mm": 292.36,
-      "Rainfall_Anomaly_Pct": -26.25,
+      "Rain_Season_mm": 311.2,
+      "Rainfall_Anomaly_Pct": -21.6,
       "TCI": 97.21,
       "VCI": 36.53
     },
     {
-      "ADM2_NAME": "Al Galabat",
-      "GSCSI": 47.9,
-      "GSCSI_Class_Label": "خطر",
-      "NDMI": -0.06,
-      "NDVI": 0.28,
-      "Rain_Season_mm": 440.74,
-      "Rainfall_Anomaly_Pct": -34.87,
-      "TCI": 97.95,
-      "VCI": 38.18
-    },
-    {
       "ADM2_NAME": "Al Gadaref",
-      "GSCSI": 47.03,
+      "GSCSI": 47.98,
       "GSCSI_Class_Label": "خطر",
       "NDMI": -0.15,
       "NDVI": 0.17,
-      "Rain_Season_mm": 387.68,
-      "Rainfall_Anomaly_Pct": -28.36,
+      "Rain_Season_mm": 419.43,
+      "Rainfall_Anomaly_Pct": -22.5,
       "TCI": 98.76,
       "VCI": 29.25
     },
     {
+      "ADM2_NAME": "Al Galabat",
+      "GSCSI": 47.46,
+      "GSCSI_Class_Label": "خطر",
+      "NDMI": -0.06,
+      "NDVI": 0.28,
+      "Rain_Season_mm": 458.17,
+      "Rainfall_Anomaly_Pct": -32.25,
+      "TCI": 97.95,
+      "VCI": 38.18
+    },
+    {
       "ADM2_NAME": "Al Fushqa",
-      "GSCSI": 45.2,
+      "GSCSI": 45.4,
       "GSCSI_Class_Label": "خطر",
       "NDMI": -0.11,
       "NDVI": 0.2,
-      "Rain_Season_mm": 395.41,
-      "Rainfall_Anomaly_Pct": -31.69,
+      "Rain_Season_mm": 419.84,
+      "Rainfall_Anomaly_Pct": -27.42,
       "TCI": 95.82,
       "VCI": 27.45
     }
@@ -76,10 +76,10 @@
       "1a9850"
     ],
     "tiles": {
-      "class": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/8863ba9df35830800e346796ce70c078-37a84c3081d2fc219b12a3c76885f5ca/tiles/{z}/{x}/{y}",
-      "gscsi": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/ae01b64de2ac67f7aa56b0e54bba38f9-25bfbe84092278ecf50fc1c06add35ea/tiles/{z}/{x}/{y}",
-      "ndvi": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/bf3e1529b9df832a0f1747e200298017-a705e3bd6311bafbeecf86f362ec6244/tiles/{z}/{x}/{y}",
-      "rainfall_anomaly": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/821eb1b033cf15af5bd2494ccd6f450e-2b10982e235ec2f2a8c686f37fbff38e/tiles/{z}/{x}/{y}"
+      "class": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/51578b7330387d6492b671c0c42a0840-89d7d093f0d86d886beb187d05a726da/tiles/{z}/{x}/{y}",
+      "gscsi": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/034897eea20cb0c4ec27729788b8d52e-4437d8bff9d62ea5ede4d1b8b98f3b05/tiles/{z}/{x}/{y}",
+      "ndvi": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/9923b3e1e0815aaa73733d95342fae1a-0d1ac0068a2ca1d6dbd3633948dfbcbe/tiles/{z}/{x}/{y}",
+      "rainfall_anomaly": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/79d689df45d2941d455938894e372d7b-a7208ae4d17f67ddd5908d9d71bd3460/tiles/{z}/{x}/{y}"
     },
     "zoom": 8
   },
@@ -89,7 +89,7 @@
     "data_latency_adjusted": false,
     "effective_cutoff_date": null,
     "end_month": 10,
-    "generated_at": "2026-12-08T19:51:43.954133Z",
+    "generated_at": "2026-12-09T04:24:34.816905Z",
     "is_ytd": false,
     "localities_with_cropland_data": 5,
     "season_year": 2026,
@@ -201,19 +201,19 @@
   },
   "summary": {
     "component_scores": {
-      "Dry_Spell_Score": 88.56,
+      "Dry_Spell_Score": 79.36,
       "LAI_Score": 5.69,
       "LST_Score": 91.15,
       "NDMI_Score": 22.48,
       "NDVI_Anomaly_Score": 43.91,
-      "Rainfall_Anomaly_Score": 25.0,
-      "SPEI_Score": 12.41,
+      "Rainfall_Anomaly_Score": 28.82,
+      "SPEI_Score": 18.13,
       "SoilMoisture_Score": 38.38,
       "VHI_Score": 68.51
     },
     "gscsi_class_label": "خطر",
-    "gscsi_mean": 48.9,
-    "rain_season_mm": 365.9,
-    "rainfall_anomaly_pct": -30.0
+    "gscsi_mean": 49.2,
+    "rain_season_mm": 389.4,
+    "rainfall_anomaly_pct": -25.4
   }
 }
