@@ -58,7 +58,7 @@
   ],
   "map": {
     "center": [
-      14.09796732233935,
+      14.097967322339354,
       35.09696697779991
     ],
     "class_labels": {
@@ -76,10 +76,10 @@
       "1a9850"
     ],
     "tiles": {
-      "class": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/b156a2d25e51ceae08d6c15156c30e23-dc784566d83505d6c4c319297fa2be76/tiles/{z}/{x}/{y}",
-      "gscsi": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/1c03c3f52398e7d02ff7cd17553eca33-650f0ee46a742fd5466927ad7cd7747d/tiles/{z}/{x}/{y}",
-      "ndvi": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/abd7302756e97f45d5739da71adadd16-f2b77157997ce1f6ce82132825d027c6/tiles/{z}/{x}/{y}",
-      "rainfall_anomaly": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/79d689df45d2941d455938894e372d7b-97c6545c106ccc34c081768faa3319dd/tiles/{z}/{x}/{y}"
+      "class": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/ef9bb8e036f27e1d17e9a630cb540adc-d088a80bdd515254cbaeb41b68b7cb19/tiles/{z}/{x}/{y}",
+      "gscsi": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/8458eb39ef21fe3ec4d16bf9d226a5a4-6ffb683c45221d7fa4ad5e9a64381e2f/tiles/{z}/{x}/{y}",
+      "ndvi": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/1701f3a9b8262df48d025325b090415b-8cf8d2e6766db22a77c0c94e99aa4f48/tiles/{z}/{x}/{y}",
+      "rainfall_anomaly": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/79d689df45d2941d455938894e372d7b-efd0d7838f2cc3b2d3c1d1e6e98cb8fa/tiles/{z}/{x}/{y}"
     },
     "zoom": 8
   },
@@ -89,7 +89,7 @@
     "data_latency_adjusted": false,
     "effective_cutoff_date": null,
     "end_month": 10,
-    "generated_at": "2026-12-12T00:55:15.495861Z",
+    "generated_at": "2026-12-12T19:02:49.782323Z",
     "is_ytd": false,
     "localities_with_cropland_data": 5,
     "season_year": 2026,
