@@ -2,7 +2,7 @@
   "localities": [
     {
       "ADM2_NAME": "Al Rahd",
-      "GSCSI": 51.15,
+      "GSCSI": 50.2,
       "GSCSI_Class_Label": "متوسط",
       "NDMI": -0.08,
       "NDVI": 0.23,
@@ -13,7 +13,7 @@
     },
     {
       "ADM2_NAME": "Al Faw",
-      "GSCSI": 49.47,
+      "GSCSI": 48.52,
       "GSCSI_Class_Label": "خطر",
       "NDMI": -0.13,
       "NDVI": 0.15,
@@ -24,7 +24,7 @@
     },
     {
       "ADM2_NAME": "Al Gadaref",
-      "GSCSI": 47.98,
+      "GSCSI": 47.02,
       "GSCSI_Class_Label": "خطر",
       "NDMI": -0.15,
       "NDVI": 0.17,
@@ -35,7 +35,7 @@
     },
     {
       "ADM2_NAME": "Al Galabat",
-      "GSCSI": 47.46,
+      "GSCSI": 46.5,
       "GSCSI_Class_Label": "خطر",
       "NDMI": -0.06,
       "NDVI": 0.28,
@@ -46,7 +46,7 @@
     },
     {
       "ADM2_NAME": "Al Fushqa",
-      "GSCSI": 45.4,
+      "GSCSI": 44.45,
       "GSCSI_Class_Label": "خطر",
       "NDMI": -0.11,
       "NDVI": 0.2,
@@ -76,10 +76,10 @@
       "1a9850"
     ],
     "tiles": {
-      "class": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/ff0c561350bdfd4c9393e49d6ad2c48b-4b53267828b223dce6d95955e16f91a3/tiles/{z}/{x}/{y}",
-      "gscsi": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/98298cdb75ac8c57e0e4003aa8026d1b-6b2d48110c1103f1fa2f12280a6345a4/tiles/{z}/{x}/{y}",
-      "ndvi": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/03ab60de6b06ebd5695693ac57a285b1-4697e42e2d7dcd3e5350d99a5ee8ca45/tiles/{z}/{x}/{y}",
-      "rainfall_anomaly": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/79d689df45d2941d455938894e372d7b-5c1412e41cdf746e31a4ffeda608c249/tiles/{z}/{x}/{y}"
+      "class": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/799a6e09c6380f755749c7ceef147779-d1985aad87b854990ee305d8637c4060/tiles/{z}/{x}/{y}",
+      "gscsi": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/8f682f951968ae35ac48b8fab821d878-7a346b46d79225454a315ff5c0967c43/tiles/{z}/{x}/{y}",
+      "ndvi": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/b8e3b27e0480bc0a2e707f21002592a7-08324649fd389e29ba91d3019f8a62fe/tiles/{z}/{x}/{y}",
+      "rainfall_anomaly": "https://earthengine.googleapis.com/v1/projects/directed-seeker-442207-q1/maps/c3ea8467210a4a654fe8461df9770336-0920dd49d12ab0e908b393a5af2b164a/tiles/{z}/{x}/{y}"
     },
     "zoom": 8
   },
@@ -89,7 +89,7 @@
     "data_latency_adjusted": false,
     "effective_cutoff_date": null,
     "end_month": 10,
-    "generated_at": "2026-12-17T23:14:10.815410Z",
+    "generated_at": "2026-12-18T02:55:07.454332Z",
     "is_ytd": false,
     "localities_with_cropland_data": 5,
     "season_year": 2026,
@@ -201,7 +201,7 @@
   },
   "summary": {
     "component_scores": {
-      "Dry_Spell_Score": 79.36,
+      "Dry_Spell_Score": 69.84,
       "LAI_Score": 5.69,
       "LST_Score": 91.15,
       "NDMI_Score": 22.48,
@@ -212,7 +212,7 @@
       "VHI_Score": 68.51
     },
     "gscsi_class_label": "خطر",
-    "gscsi_mean": 49.2,
+    "gscsi_mean": 48.3,
     "rain_season_mm": 389.4,
     "rainfall_anomaly_pct": -25.4
   }
